@@ -1,5 +1,4 @@
 # darcula.inactiveBackground
-!()[screenshots/darcula.inactiveBackground.png]
 ![](https://raw.githubusercontent.com/wiki/zchee/Seti_JetBrains/screenshots/darcula.inactiveBackground.png)
 ```
 # suppress inspection "UnusedProperty" for whole file
