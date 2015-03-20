@@ -1,3 +1,5 @@
+# darcula.inactiveBackground
+
 ```
 # suppress inspection "UnusedProperty" for whole file
 darcula.background=0e1112
